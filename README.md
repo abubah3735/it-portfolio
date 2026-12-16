@@ -1,0 +1,23 @@
+# Abu B. Bah | IT portfolio
+
+Towson University · Information Technology · Expected May 2027
+
+Academic projects and lab notes focused on network troubleshooting, infrastructure and IT support. These summaries describe coursework and simulations. The code examples are transcribed or adapted from my submissions. Team documents are excluded.
+
+## Projects
+
+### [JGM | Connecting two simulated offices](jgm-network.md)
+Troubleshooting IP connectivity in Cisco Packet Tracer.
+
+### [Chesapeake Solutions | Cloud planning](chesapeake-cloud.md)
+Comparing Microsoft 365 licensing and demonstrating an EC2 deployment.
+
+### [Blue Hen | Restaurant tablet pilot](blue-hen.md)
+Coordinating an eight-person system architecture team.
+
+### [AWS and Google Cloud | Infrastructure labs](cloud-labs.md)
+Building a virtual network, monitoring compute and connecting to a database.
+
+### [Python, Perl and JavaScript | Interactive programs](scripting.md)
+A banking simulation, a grade tracker and a Python guessing game.
+

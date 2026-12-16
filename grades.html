@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Grade tracker</title>
+<h1>Grade tracker</h1>
+<p>Use ten fictional names and numeric grades. Nothing is stored.</p>
+<button id="start">Enter grades</button>
+<pre id="results"></pre>
+<script>
+class Student {
+  constructor(grade, name) {
+    this.grade = grade;
+    this.name = name;
+  }
+}
+
+function inputGrade() {
+  const studentsArray = [];
+  for (let i = 0; i < 10; i++) {
+    const name = prompt("Enter student name");
+    if (name === null) return;
+    const raw = prompt("Enter student grade");
+    if (raw === null) return;
+    if (!name.trim() || !raw.trim() || !Number.isFinite(Number(raw))) {
+      alert("Enter a name and a numeric grade.");
+      i--;
+      continue;
+    }
+    studentsArray.push(new Student(Number(raw), name));
+  }
+  return studentsArray;
+}
+
+function maxGrade(studentsArray) {
+  let max = studentsArray[0];
+  for (let i = 1; i < studentsArray.length; i++) {
+    if (studentsArray[i].grade > max.grade) max = studentsArray[i];
+  }
+  return max;
+}
+
+document.getElementById("start").onclick = () => {
+  const students = inputGrade();
+  if (!students) return;
+  const best = maxGrade(students);
+  const lines = students.map(s => s.name + " " + s.grade);
+  lines.push("Highest grade: " + best.name + " " + best.grade);
+  document.getElementById("results").textContent = lines.join("\n");
+};
+</script>
+</html>
